@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MyBuyalotApp.AddPorductPage"
+             Title="AddPorduct">
+    <VerticalStackLayout Spacing="10">
+        <Entry
+            x:Name="ProductIDEntry"
+            Placeholder="ProductID"/>
+        <Entry
+            x:Name="ProductNameEntry"
+            Placeholder="ProductName"/>
+        <Entry 
+            x:Name="ProductPriceEntry"
+            Placeholder="ProductPrice"
+            Keyboard="Numeric"/>
+        <Button
+            Text="AddProducts"
+            Clicked="OnAddClicked"/>
+    </VerticalStackLayout>
+</ContentPage>

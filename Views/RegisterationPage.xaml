@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MyBuyalotApp.RegisterationPage"
+             Title="RegisterationPage">
+    <VerticalStackLayout Spacing="10">
+        <Entry
+            x:Name="FullNameEntry"
+            Placeholder="FullName"/>
+        <Entry
+            x:Name="EmailAddressEntry"
+            Placeholder="EmailAddress"/>
+        <Entry
+            x:Name="AddressEditor"
+            Placeholder="Address"/>
+        <Entry
+            x:Name="MobileNumberEntry"
+            Placeholder="MobileNumber"/>
+        <Entry 
+            x:Name="PasswordEntry"
+            Placeholder="PasswordHash"
+            IsPassword="True"/>
+        <Button
+            Text="Register"
+            Clicked="OnRegisterClicked"/>
+    </VerticalStackLayout>
+</ContentPage>

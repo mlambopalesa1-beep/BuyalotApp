@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MyBuyalotApp.ViewProduuctPage"
+             Title="Products">
+    <VerticalStackLayout Padding="10">
+        <CollectionView
+            x:Name=" ProductList"
+            ItemsLayout="Single">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout
+                            Padding="10"
+                            Orientation="Vertical">
+                            <HorizontalStackLayout>
+                                <VerticalStackLayout>
+                                    <Label
+                                        Text="{Binding FullName}"
+                                        FontAttributes="Bold"/>
+                                    <Label
+                                        Text="{Binding ProductID}"/>
+                                    <Label
+                                        Text="{Binding Price, StringFormat='R{0:F2}'}"/>
+                                </VerticalStackLayout>
+                            </HorizontalStackLayout>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>
